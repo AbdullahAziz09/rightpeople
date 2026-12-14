@@ -18,7 +18,7 @@ export default function HireStaffFloat() {
 
   return (
     <a
-      href="tel:+971500000000"
+      href="tel:+971551811974"
       className={`fixed bottom-6 left-6 z-40 flex items-center gap-3 rounded-full bg-gradient-to-r from-brand-800 to-brand-600 py-2 pl-2 pr-5 text-white shadow-soft ring-1 ring-white/10 transition-all duration-300 hover:scale-105 active:scale-95 ${
         hidden ? "pointer-events-none -translate-y-20 opacity-0" : "opacity-100"
       }`}
@@ -30,7 +30,7 @@ export default function HireStaffFloat() {
       <span className="text-sm font-bold leading-tight">Hire Staff</span>
       <span className="hidden items-center gap-1.5 border-l border-white/20 pl-3 text-sm font-medium text-ink-100 sm:flex">
         <Phone size={14} />
-        +971 50 000 0000
+        +971 55 181 1974
       </span>
     </a>
   );

@@ -28,13 +28,11 @@ export default function Navbar() {
     >
       <nav className="section flex h-20 items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <span className="h-10 w-10 shrink-0 overflow-hidden rounded-xl">
-            <img
-              src="/images/logo-icon.png"
-              alt="Right People UAE"
-              className="h-full w-full object-cover object-center"
-            />
-          </span>
+          <img
+            src="/images/logo-icon.jpg"
+            alt="Right People UAE"
+            className="h-10 w-auto shrink-0 rounded-lg object-contain sm:h-12"
+          />
           <span className="text-lg font-extrabold tracking-tight text-ink-900">
             Right People <span className="text-brand-600">UAE</span>
           </span>

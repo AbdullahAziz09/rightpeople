@@ -8,13 +8,11 @@ export default function Footer() {
       <div className="section grid grid-cols-1 gap-12 py-16 sm:grid-cols-2 md:grid-cols-4">
         <div className="sm:col-span-2">
           <Link to="/" className="flex items-center gap-2.5">
-            <span className="h-11 w-11 shrink-0 overflow-hidden rounded-xl">
-              <img
-                src="/images/logo-icon.png"
-                alt="Right People UAE"
-                className="h-full w-full object-cover object-center"
-              />
-            </span>
+            <img
+              src="/images/logo-icon.jpg"
+              alt="Right People UAE"
+              className="h-11 w-auto shrink-0 rounded-lg object-contain sm:h-12"
+            />
             <span className="text-lg font-extrabold tracking-tight text-white">
               Right People <span className="text-brand-400">UAE</span>
             </span>
@@ -66,7 +64,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://wa.me/971000000000"
+                href="https://wa.me/971551811974"
                 target="_blank"
                 rel="noreferrer"
                 className="group flex items-center gap-2 text-ink-300 transition-colors hover:text-white"
@@ -74,7 +72,7 @@ export default function Footer() {
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/5 text-brand-400 transition-colors group-hover:bg-brand-600 group-hover:text-white">
                   <MessageCircle size={15} />
                 </span>
-                WhatsApp us
+                +971 55 181 1974
               </a>
             </li>
             <li>

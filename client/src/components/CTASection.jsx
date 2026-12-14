@@ -22,7 +22,7 @@ export default function CTASection() {
                 Request Talent <ArrowUpRight size={16} />
               </Link>
               <a
-                href="https://wa.me/971000000000"
+                href="https://wa.me/971551811974"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-ghost"
