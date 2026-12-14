@@ -1,8 +1,8 @@
-import { Suspense, lazy } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import CubeIcon from "../components/CubeIcon";
 import FlipCard from "../components/FlipCard";
+import CategoryDropdown from "../components/CategoryDropdown";
 import {
   ArrowUpRight,
   Search,
@@ -23,9 +23,15 @@ import TestimonialsSection from "../components/TestimonialsSection";
 import FAQSection from "../components/FAQSection";
 import CTASection from "../components/CTASection";
 import TiltCard from "../components/TiltCard";
-import { coreValues, whyChooseUs, services, howWeWork, stats } from "../data/content";
-
-const HeroScene = lazy(() => import("../components/HeroScene"));
+import {
+  coreValues,
+  whyChooseUs,
+  services,
+  howWeWork,
+  stats,
+  heroCategories,
+  audienceCards,
+} from "../data/content";
 
 const highlightIcons = [Search, ShieldCheck, MessagesSquare, Users2];
 const serviceIcons = [Briefcase, FileSignature, Target, LineChart];
@@ -42,46 +48,66 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink-950">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(50,112,255,0.35),transparent_45%),radial-gradient(circle_at_80%_0%,rgba(50,112,255,0.25),transparent_40%)]" />
-        <div className="pointer-events-none absolute inset-0 opacity-80">
-          <Suspense fallback={null}>
-            <HeroScene />
-          </Suspense>
-        </div>
-        <div className="section relative z-10 flex flex-col items-center py-28 text-center sm:py-36">
-          <Reveal>
-            <span className="eyebrow bg-white/10 text-brand-200">
-              Dubai · UAE Recruitment Partner
-            </span>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h1 className="mt-6 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl">
-              Right People. <span className="text-brand-400">Right Place.</span>{" "}
-              Right Future.
-            </h1>
-          </Reveal>
-          <Reveal delay={0.2}>
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-300 sm:text-lg">
-              A Dubai-based recruitment partner helping employers across the
-              UAE find talent that fits — through understanding, careful
-              screening, and relationships built to last.
-            </p>
-          </Reveal>
-          <Reveal delay={0.3}>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-              <Link to="/request-talent" className="btn-primary">
-                I'm Hiring <ArrowUpRight size={16} />
-              </Link>
-              <Link to="/jobs" className="btn bg-white/10 text-white ring-1 ring-white/20 hover:bg-white/20">
-                I'm Looking for a Job
-              </Link>
-            </div>
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(63,168,102,0.35),transparent_45%),radial-gradient(circle_at_80%_0%,rgba(63,168,102,0.25),transparent_40%)]" />
+        <div className="section relative z-10 py-20 sm:py-28">
+          <div className="flex flex-col items-center text-center">
+            <Reveal>
+              <span className="eyebrow bg-white/10 text-brand-200">
+                Domestic &amp; Corporate Staffing in the UAE
+              </span>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <h1 className="mt-6 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+                One Agency for Your{" "}
+                <span className="text-brand-400">Home</span> and Your{" "}
+                <span className="text-brand-400">Business</span>
+              </h1>
+            </Reveal>
+            <Reveal delay={0.2}>
+              <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-300 sm:text-lg">
+                Right People helps UAE families find maids, cleaners, and
+                drivers, and helps companies recruit skilled staff, with
+                clear terms and fast support.
+              </p>
+            </Reveal>
+          </div>
+
+          {/* Category selector */}
+          <Reveal delay={0.3} className="mx-auto mt-10 grid max-w-xl grid-cols-2 gap-3">
+            {heroCategories.map((cat) => (
+              <CategoryDropdown key={cat.label} label={cat.label} options={cat.options} />
+            ))}
           </Reveal>
 
-          <Reveal delay={0.4} className="mt-20 w-full">
+          {/* Audience cards */}
+          <div className="mt-14 grid gap-6 sm:grid-cols-2">
+            {audienceCards.map((card, i) => (
+              <Reveal key={card.title} delay={0.4 + i * 0.1}>
+                <TiltCard className="flex h-full flex-col overflow-hidden rounded-2xl bg-white/5 ring-1 ring-white/10">
+                  <img
+                    src={card.image}
+                    alt={card.title}
+                    loading="lazy"
+                    className="h-44 w-full object-cover sm:h-52"
+                  />
+                  <div className="flex flex-1 flex-col p-6">
+                    <h3 className="text-lg font-bold text-white">{card.title}</h3>
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-300">
+                      {card.description}
+                    </p>
+                    <Link to="/request-talent" className="btn-primary mt-5 self-start">
+                      {card.cta} <ArrowUpRight size={16} />
+                    </Link>
+                  </div>
+                </TiltCard>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal delay={0.6} className="mt-16 w-full">
             <div className="grid grid-cols-2 gap-6 border-t border-white/10 pt-10 sm:grid-cols-4">
               {stats.map((s) => (
-                <div key={s.label}>
+                <div key={s.label} className="text-center">
                   <p className="text-3xl font-extrabold text-white sm:text-4xl">{s.value}</p>
                   <p className="mt-1 text-xs text-ink-400 sm:text-sm">{s.label}</p>
                 </div>

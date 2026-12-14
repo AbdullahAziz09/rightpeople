@@ -7,6 +7,48 @@ export const navLinks = [
   { label: "Careers", to: "/apply" },
 ];
 
+export const heroCategories = [
+  {
+    label: "Domestic / Home",
+    options: [
+      { label: "Maids", to: "/request-talent" },
+      { label: "Nanny", to: "/request-talent" },
+      { label: "Home Cleaners", to: "/request-talent" },
+      { label: "Home Helpers", to: "/request-talent" },
+      { label: "All Domestic Services", to: "/services" },
+    ],
+  },
+  {
+    label: "Corporate",
+    options: [
+      { label: "Permanent Staffing", to: "/request-talent" },
+      { label: "Contract Staffing", to: "/request-talent" },
+      { label: "Executive Search", to: "/request-talent" },
+      { label: "Specialist Recruitment", to: "/request-talent" },
+      { label: "All Corporate Services", to: "/services" },
+    ],
+  },
+];
+
+export const audienceCards = [
+  {
+    title: "For Your Home",
+    description:
+      "Maids, cleaners, and household drivers, with clear packages and quick replacement.",
+    cta: "Hire for Home",
+    image:
+      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&crop=faces,entropy&w=800&h=560&q=80",
+  },
+  {
+    title: "For Your Business",
+    description:
+      "Permanent, contract, and specialist hiring for UAE companies.",
+    cta: "Hire for Business",
+    image:
+      "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&crop=faces,entropy&w=800&h=560&q=80",
+  },
+];
+
 export const coreValues = [
   {
     title: "People-Focused Approach",

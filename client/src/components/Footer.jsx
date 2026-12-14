@@ -35,7 +35,7 @@ export default function Footer() {
               <li key={link.to}>
                 <Link
                   to={link.to}
-                  className="inline-flex items-center gap-1 text-ink-300 transition-colors hover:text-white"
+                  className="inline-flex items-center gap-1 text-ink-300 transition-colors hover:text-lime-500"
                 >
                   {link.label}
                 </Link>

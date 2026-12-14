@@ -9,7 +9,7 @@ export default function Jobs() {
   return (
     <>
       <section className="relative overflow-hidden bg-ink-950 py-24 text-center sm:py-32">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(50,112,255,0.3),transparent_50%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(63,168,102,0.3),transparent_50%)]" />
         <div className="section relative">
           <Reveal>
             <span className="eyebrow bg-white/10 text-brand-200">Current Openings</span>
