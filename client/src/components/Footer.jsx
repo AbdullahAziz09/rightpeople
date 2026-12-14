@@ -7,12 +7,16 @@ export default function Footer() {
     <footer className="bg-ink-950 text-ink-200">
       <div className="section grid grid-cols-1 gap-12 py-16 sm:grid-cols-2 md:grid-cols-4">
         <div className="sm:col-span-2">
-          <Link to="/" className="flex items-center gap-2">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white font-extrabold">
-              R
+          <Link to="/" className="flex items-center gap-2.5">
+            <span className="h-11 w-11 shrink-0 overflow-hidden rounded-xl">
+              <img
+                src="/images/logo-icon.png"
+                alt="Right People UAE"
+                className="h-full w-full object-cover object-center"
+              />
             </span>
             <span className="text-lg font-extrabold tracking-tight text-white">
-              Right<span className="text-brand-400">People</span>
+              Right People <span className="text-brand-400">UAE</span>
             </span>
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-400">

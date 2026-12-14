@@ -15,7 +15,7 @@ export default function CategoryDropdown({ label, options }) {
   }, []);
 
   return (
-    <div ref={ref} className="relative h-full">
+    <div ref={ref} className="relative flex-1 basis-0">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}

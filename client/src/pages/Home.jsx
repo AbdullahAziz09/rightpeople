@@ -73,7 +73,7 @@ export default function Home() {
           </div>
 
           {/* Category selector */}
-          <Reveal delay={0.3} className="mx-auto mt-10 grid max-w-xl grid-cols-2 gap-3">
+          <Reveal delay={0.3} className="mx-auto mt-10 flex max-w-xl gap-3">
             {heroCategories.map((cat) => (
               <CategoryDropdown key={cat.label} label={cat.label} options={cat.options} />
             ))}
