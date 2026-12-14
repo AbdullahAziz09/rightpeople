@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import CubeIcon from "../components/CubeIcon";
 import FlipCard from "../components/FlipCard";
-import CategoryDropdown from "../components/CategoryDropdown";
+import CategoryLists from "../components/CategoryLists";
 import {
   ArrowUpRight,
   Search,
@@ -30,7 +30,6 @@ import {
   howWeWork,
   stats,
   heroCategories,
-  audienceCards,
 } from "../data/content";
 
 const highlightIcons = [Search, ShieldCheck, MessagesSquare, Users2];
@@ -48,6 +47,13 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-ink-950">
+        <img
+          src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&crop=entropy&w=1600&h=1000&q=80"
+          alt="Dubai skyline"
+          loading="eager"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-25"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink-950/80 via-ink-950/90 to-ink-950" />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(63,168,102,0.35),transparent_45%),radial-gradient(circle_at_80%_0%,rgba(63,168,102,0.25),transparent_40%)]" />
         <div className="section relative z-10 py-20 sm:py-28">
           <div className="flex flex-col items-center text-center">
@@ -73,36 +79,9 @@ export default function Home() {
           </div>
 
           {/* Category selector */}
-          <Reveal delay={0.3} className="mx-auto mt-10 flex max-w-xl gap-3">
-            {heroCategories.map((cat) => (
-              <CategoryDropdown key={cat.label} label={cat.label} options={cat.options} />
-            ))}
+          <Reveal delay={0.3} className="mx-auto mt-10 max-w-2xl">
+            <CategoryLists categories={heroCategories} />
           </Reveal>
-
-          {/* Audience cards */}
-          <div className="mt-14 grid gap-6 sm:grid-cols-2">
-            {audienceCards.map((card, i) => (
-              <Reveal key={card.title} delay={0.4 + i * 0.1}>
-                <TiltCard className="flex h-full flex-col overflow-hidden rounded-2xl bg-white/5 ring-1 ring-white/10">
-                  <img
-                    src={card.image}
-                    alt={card.title}
-                    loading="lazy"
-                    className="h-44 w-full object-cover sm:h-52"
-                  />
-                  <div className="flex flex-1 flex-col p-6">
-                    <h3 className="text-lg font-bold text-white">{card.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-300">
-                      {card.description}
-                    </p>
-                    <Link to="/request-talent" className="btn-primary mt-5 self-start">
-                      {card.cta} <ArrowUpRight size={16} />
-                    </Link>
-                  </div>
-                </TiltCard>
-              </Reveal>
-            ))}
-          </div>
 
           <Reveal delay={0.6} className="mt-16 w-full">
             <div className="grid grid-cols-2 gap-6 border-t border-white/10 pt-10 sm:grid-cols-4">

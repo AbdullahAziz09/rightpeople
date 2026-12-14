@@ -30,25 +30,6 @@ export const heroCategories = [
   },
 ];
 
-export const audienceCards = [
-  {
-    title: "For Your Home",
-    description:
-      "Maids, cleaners, and household drivers, with clear packages and quick replacement.",
-    cta: "Hire for Home",
-    image:
-      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&crop=faces,entropy&w=800&h=560&q=80",
-  },
-  {
-    title: "For Your Business",
-    description:
-      "Permanent, contract, and specialist hiring for UAE companies.",
-    cta: "Hire for Business",
-    image:
-      "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&crop=faces,entropy&w=800&h=560&q=80",
-  },
-];
-
 export const coreValues = [
   {
     title: "People-Focused Approach",
