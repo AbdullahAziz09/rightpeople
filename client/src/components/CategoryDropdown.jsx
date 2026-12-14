@@ -15,12 +15,12 @@ export default function CategoryDropdown({ label, options }) {
   }, []);
 
   return (
-    <div ref={ref} className="relative">
+    <div ref={ref} className="relative h-full">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        className={`flex w-full items-center justify-between gap-2 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold transition-colors ${
+        className={`flex h-full min-h-[56px] w-full items-center justify-between gap-2 rounded-xl border px-4 py-3.5 text-left text-sm font-semibold leading-snug transition-colors ${
           open
             ? "border-brand-400 bg-white text-ink-900"
             : "border-white/15 bg-white/5 text-white hover:bg-white/10"
